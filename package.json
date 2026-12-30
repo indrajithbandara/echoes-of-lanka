@@ -1,0 +1,22 @@
+{
+  "name": "echoes-of-lanka",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Echoes of Lanka (ලක්දිව ප්‍රතිරාවය) — Discover the Echoes of Ancient Sri Lanka. A browser-based 3D historical adventure game inspired by ancient Anuradhapura.",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "@fontsource/noto-sans-sinhala": "^6.0.0",
+    "@fontsource/noto-serif-sinhala": "^6.0.0",
+    "three": "^0.172.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.172.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}
